@@ -10,6 +10,8 @@
 
 **Get it:** [Cedar Arcade in our shop](https://cedarscripts.gumroad.com/l/cdr-arcade), €24.99, one key per server, updates included. Questions before you buy: [Discord](https://discord.gg/N7MJxzhPAS).
 
+Try one of the eight games on your own server first, free: [cdr_skyline](https://github.com/z27mohammed/cdr_skyline) (MIT)
+
 Eight original arcade games on cabinets you place in the game. The server never believes a score: it plays every run again from the player's button presses and uses its own result.
 
 | | |
