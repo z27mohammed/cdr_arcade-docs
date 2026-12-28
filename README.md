@@ -1,6 +1,6 @@
 # Cedar Arcade: FiveM arcade script for Qbox, QBCore and ESX
 
-> **This is the documentation of Cedar Arcade 1.0.3, a paid script. The script itself is not in this repository.**
+> **This is the documentation of Cedar Arcade 1.0.5, a paid script. The script itself is not in this repository.**
 
 **[▶ Play 2 of the 8 games in your browser](https://z27mohammed.github.io/cedar-demos/arcade/)**, nothing to install, no account.
 
@@ -123,6 +123,9 @@ Another framework, inventory or bank script: change `bridge/server.lua`, it is t
 ## Tested
 The game cores and the score check (automated, many thousand runs), the interface in all three languages, and the server part on real FXServers with Qbox, QBCore and ESX.
 
+## FiveM for GTAV Enhanced
+The server side starts and passes our self-tests on FiveM for GTAV Enhanced (server build 182) with Qbox. The part that runs on the player's PC has not been tried there yet. Qbox needs ox_inventory 2.48.3 or newer there.
+
 ## Quick check after installing
 A few minutes on your own server, because maps and other scripts can change these things:
 - place one cabinet and one prize counter: floor height, direction and where you stand
@@ -136,6 +139,20 @@ Something off? https://discord.gg/N7MJxzhPAS
 The licence key comes with your purchase. Put `set cdr_license_key "KEY"` in your server.cfg **before** `ensure cdr_arcade` (use `set`, not `setr`). One key per server. If you run several of our scripts you can use one key per resource with `set cdr_license_key_<resource> "KEY"`. The script validates the key online when it starts; without a valid key it prints a message and stops. If our licence server cannot be reached, a key that was confirmed on your server in the last 14 days keeps working. The server needs outbound HTTPS. Problems: https://discord.gg/N7MJxzhPAS (terms: LICENSE.txt in the download).
 
 ## Changelog
+### 1.0.5
+- Without ox_target, the key help disappeared while an admin placed or moved a cabinet beside another one.
+- When the server did not answer once, the "press E" at cabinets could stop working until the player reconnected. The same could happen to the cabinets themselves when one was deleted while its model was loading.
+- Cabinets work again after `restart ox_target`.
+- Players pay the price that is on their button, also when an admin changes it in that moment. Leaving the page while the coin is on its way no longer costs a game.
+- While the page is open, the gamepad no longer moves the character, and the Esc that closes the page no longer opens the pause menu.
+- Placing: only Backspace cancels (Esc and the right mouse button did too), a moved cabinet keeps its direction, and the see-through cabinet is removed when the script is stopped.
+- Leaderboard: with equal scores, the list and the line below it show the same place.
+
+### 1.0.4
+- FiveM for GTAV Enhanced gives the id of a player who left to the next one who joins. If somebody left while the database was still working, that next player could get his prize, winnings, refund or till money, or pay his entry fee or duel stake. The script now checks who it is before it pays or charges. Winnings and refunds stay owed until he is back, tickets and till money go back.
+- Tournaments did not load on FiveM for GTAV Enhanced, because one line was not allowed in its newer Lua version.
+- If the licence server never answers a request, the script now stops waiting after 15 seconds and asks again. Before, it waited without end and stayed idle.
+
 ### 1.0.3
 - Placing a cabinet: when the crosshair was on nothing within reach, the see-through cabinet disappeared and the cabinet was saved at 0, 0 in the sea. It now stands on the floor in front of you until you aim at a spot, the reach is longer, and 0, 0 is refused. A cabinet that was saved there can be moved with the admin page. Thanks to Keith (Crown City RP) for the report.
 
