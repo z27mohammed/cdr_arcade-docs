@@ -1,6 +1,6 @@
 # Cedar Arcade: FiveM arcade script for Qbox, QBCore and ESX
 
-> **This is the documentation of Cedar Arcade 1.0.2, a paid script. The script itself is not in this repository.**
+> **This is the documentation of Cedar Arcade 1.0.3, a paid script. The script itself is not in this repository.**
 
 **[▶ Play 2 of the 8 games in your browser](https://z27mohammed.github.io/cedar-demos/arcade/)**, nothing to install, no account.
 
@@ -136,6 +136,9 @@ Something off? https://discord.gg/N7MJxzhPAS
 The licence key comes with your purchase. Put `set cdr_license_key "KEY"` in your server.cfg **before** `ensure cdr_arcade` (use `set`, not `setr`). One key per server. If you run several of our scripts you can use one key per resource with `set cdr_license_key_<resource> "KEY"`. The script validates the key online when it starts; without a valid key it prints a message and stops. If our licence server cannot be reached, a key that was confirmed on your server in the last 14 days keeps working. The server needs outbound HTTPS. Problems: https://discord.gg/N7MJxzhPAS (terms: LICENSE.txt in the download).
 
 ## Changelog
+### 1.0.3
+- Placing a cabinet: when the crosshair was on nothing within reach, the see-through cabinet disappeared and the cabinet was saved at 0, 0 in the sea. It now stands on the floor in front of you until you aim at a spot, the reach is longer, and 0, 0 is refused. A cabinet that was saved there can be moved with the admin page. Thanks to Keith (Crown City RP) for the report.
+
 ### 1.0.2
 - A player who goes down (last stand or dead) with a medical script running now leaves the cabinet, and cannot open one while down.
 
