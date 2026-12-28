@@ -1,6 +1,6 @@
 # Cedar Arcade: FiveM arcade script for Qbox, QBCore and ESX
 
-> **This is the documentation of Cedar Arcade 1.0.5, a paid script. The script itself is not in this repository.**
+> **This is the documentation of Cedar Arcade 1.1.0, a paid script. The script itself is not in this repository.**
 
 **[▶ Play 2 of the 8 games in your browser](https://z27mohammed.github.io/cedar-demos/arcade/)**, nothing to install, no account.
 
@@ -25,7 +25,9 @@ Eight original arcade games on cabinets you place in the game. The server never 
 | **Rooftop Courier** | Runner: jump, slide, collect |
 | **Last Light** | Top-down shooter from a lamp room |
 
-Keyboard and gamepad, English / Italian / Arabic (right to left). All sound is synthesised, there are no audio files.
+Keyboard and gamepad. English, Italiano, العربية (right to left), Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands. All sound is synthesised, there are no audio files.
+
+German, French, Spanish, Brazilian Portuguese, Turkish, Polish and Dutch are new. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS).
 
 ## Requirements
 - [ox_lib](https://github.com/overextended/ox_lib), [oxmysql](https://github.com/overextended/oxmysql), a MySQL/MariaDB database
@@ -37,7 +39,7 @@ Keyboard and gamepad, English / Italian / Arabic (right to left). All sound is s
 2. In `server.cfg`, after the framework, inventory and ox_target:
    ```
    set cdr_license_key "YOUR-KEY"   # the key from your receipt
-   setr ox:locale "en"              # en, it or ar
+   setr ox:locale "en"              # en, it, ar, de, fr, es, pt-br, tr, pl or nl
    add_ace group.admin cdr_arcade.admin allow
    ensure cdr_arcade
    ```
@@ -141,6 +143,10 @@ Something off? https://discord.gg/N7MJxzhPAS
 The licence key comes with your purchase. Put `set cdr_license_key "KEY"` in your server.cfg **before** `ensure cdr_arcade` (use `set`, not `setr`). One key per server. If you run several of our scripts you can use one key per resource with `set cdr_license_key_<resource> "KEY"`. The script validates the key online when it starts; without a valid key it prints a message and stops. If our licence server cannot be reached, a key that was confirmed on your server in the last 14 days keeps working. The server needs outbound HTTPS. Problems: https://discord.gg/N7MJxzhPAS (terms: LICENSE.txt in the download).
 
 ## Changelog
+### 1.1.0
+- Seven new languages: Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands. Set them with `setr ox:locale`, for example `"de"` or `"pt-br"`. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS).
+- The prizes and tournaments in `config.lua` have names in all ten languages. Old config files keep working: a name without your language is shown in English. To get the new ones, copy the `label` and `name` tables.
+
 ### 1.0.5
 - Without ox_target, the key help disappeared while an admin placed or moved a cabinet beside another one.
 - When the server did not answer once, the "press E" at cabinets could stop working until the player reconnected. The same could happen to the cabinets themselves when one was deleted while its model was loading.
