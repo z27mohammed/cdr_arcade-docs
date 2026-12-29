@@ -10,6 +10,10 @@
 
 **Get it:** [Cedar Arcade in our shop](https://cedarscripts.gumroad.com/l/cdr-arcade), €24.99, one key per server, updates included. Questions before you buy: [Discord](https://discord.gg/N7MJxzhPAS).
 
+**In the game**, recorded by Keith on his server, Crown City RP (Qbox). The whole clip is on the [shop page](https://cedarscripts.gumroad.com/l/cdr-arcade).
+
+![From the menu into a round of Tide Table](media/arcade.gif)
+
 Try one of the eight games on your own server first, free: [cdr_skyline](https://github.com/z27mohammed/cdr_skyline) (MIT)
 
 Eight original arcade games on cabinets you place in the game. The server never believes a score: it plays every run again from the player's button presses and uses its own result.
