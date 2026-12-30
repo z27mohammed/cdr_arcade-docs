@@ -1,6 +1,6 @@
 # Cedar Arcade: FiveM arcade script for Qbox, QBCore and ESX
 
-> **This is the documentation of Cedar Arcade 1.1.0, a paid script. The script itself is not in this repository.**
+> **This is the documentation of Cedar Arcade 1.1.1, a paid script. The script itself is not in this repository.**
 
 **[▶ Play 2 of the 8 games in your browser](https://z27mohammed.github.io/cedar-demos/arcade/)**, nothing to install, no account.
 
@@ -144,9 +144,12 @@ A few minutes on your own server, because maps and other scripts can change thes
 Something off? https://discord.gg/N7MJxzhPAS
 
 ## Licence key
-The licence key comes with your purchase. Put `set cdr_license_key "KEY"` in your server.cfg **before** `ensure cdr_arcade` (use `set`, not `setr`). One key per server. If you run several of our scripts you can use one key per resource with `set cdr_license_key_<resource> "KEY"`. The script validates the key online when it starts; without a valid key it prints a message and stops. If our licence server cannot be reached, a key that was confirmed on your server in the last 14 days keeps working. The server needs outbound HTTPS. Problems: https://discord.gg/N7MJxzhPAS (terms: LICENSE.txt in the download).
+The licence key comes with your purchase. Put `set cdr_license_key "KEY"` in your server.cfg **before** `ensure cdr_arcade` (use `set`, not `setr`). One key per server. If you run several of our scripts you can use one key per resource with `set cdr_license_key_<resource> "KEY"`. The script validates the key online when it starts; without a valid key it prints a message and stops. If our licence server cannot be reached, a key that was confirmed on your server in the last 14 days keeps working. The server needs outbound HTTPS. The script reads the current address of our licence server from a small file on GitHub (`raw.githubusercontent.com`, or `z27mohammed.github.io` if that fails), so GitHub sees the IP address of your game server, but never your key. Problems: https://discord.gg/N7MJxzhPAS (terms: LICENSE.txt in the download).
 
 ## Changelog
+### 1.1.1
+- The licence check finds our server also after it has moved. Please update before 13 January 2027: older versions cannot confirm a key after that. Nothing else has changed, your key and your `config.lua` stay the same.
+
 ### 1.1.0
 - Seven new languages: Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands. Set them with `setr ox:locale`, for example `"de"` or `"pt-br"`. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS).
 - The prizes and tournaments in `config.lua` have names in all ten languages. Old config files keep working: a name without your language is shown in English. To get the new ones, copy the `label` and `name` tables.
