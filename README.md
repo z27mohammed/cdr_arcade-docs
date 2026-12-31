@@ -8,9 +8,9 @@
 
 *UI renders. The backdrops are drawn and are not game screenshots.*
 
-**Get it:** [Cedar Arcade in our shop](https://cedarscripts.gumroad.com/l/cdr-arcade), €24.99, one key per server, updates included. Questions before you buy: [Discord](https://discord.gg/N7MJxzhPAS).
+**Get it:** [Cedar Arcade on Tebex](https://cedar-scripts.tebex.store/package/7930388), €24.99 plus VAT, updates included. You download it from your own Cfx.re account, no licence key is needed. Questions before you buy: [Discord](https://discord.gg/N7MJxzhPAS).
 
-**In the game**, recorded by Keith on his server, Crown City RP (Qbox). The whole clip is on the [shop page](https://cedarscripts.gumroad.com/l/cdr-arcade).
+**In the game**, recorded by Keith on his server, Crown City RP (Qbox). The whole clip is [here](https://z27mohammed.github.io/cedar-clips/#arcade).
 
 ![From the menu into a round of Tide Table](media/arcade.gif)
 
@@ -42,7 +42,6 @@ German, French, Spanish, Brazilian Portuguese, Turkish, Polish and Dutch are new
 1. Copy `cdr_arcade` into your resources folder.
 2. In `server.cfg`, after the framework, inventory and ox_target:
    ```
-   set cdr_license_key "YOUR-KEY"   # the key from your receipt
    setr ox:locale "en"              # en, it, ar, de, fr, es, pt-br, tr, pl or nl
    add_ace group.admin cdr_arcade.admin allow
    ensure cdr_arcade
@@ -143,12 +142,9 @@ A few minutes on your own server, because maps and other scripts can change thes
 
 Something off? https://discord.gg/N7MJxzhPAS
 
-## Licence key
-The licence key comes with your purchase. Put `set cdr_license_key "KEY"` in your server.cfg **before** `ensure cdr_arcade` (use `set`, not `setr`). One key per server. If you run several of our scripts you can use one key per resource with `set cdr_license_key_<resource> "KEY"`. The script validates the key online when it starts; without a valid key it prints a message and stops. If our licence server cannot be reached, a key that was confirmed on your server in the last 14 days keeps working. The server needs outbound HTTPS. The script reads the current address of our licence server from a small file on GitHub (`raw.githubusercontent.com`, or `z27mohammed.github.io` if that fails), so GitHub sees the IP address of your game server, but never your key. Problems: https://discord.gg/N7MJxzhPAS (terms: LICENSE.txt in the download).
+
 
 ## Changelog
-### 1.1.1
-- The licence check finds our server also after it has moved. Please update before 13 January 2027: older versions cannot confirm a key after that. Nothing else has changed, your key and your `config.lua` stay the same.
 
 ### 1.1.0
 - Seven new languages: Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands. Set them with `setr ox:locale`, for example `"de"` or `"pt-br"`. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS).
@@ -166,7 +162,6 @@ The licence key comes with your purchase. Put `set cdr_license_key "KEY"` in you
 ### 1.0.4
 - FiveM for GTAV Enhanced gives the id of a player who left to the next one who joins. If somebody left while the database was still working, that next player could get his prize, winnings, refund or till money, or pay his entry fee or duel stake. The script now checks who it is before it pays or charges. Winnings and refunds stay owed until he is back, tickets and till money go back.
 - Tournaments did not load on FiveM for GTAV Enhanced, because one line was not allowed in its newer Lua version.
-- If the licence server never answers a request, the script now stops waiting after 15 seconds and asks again. Before, it waited without end and stayed idle.
 
 ### 1.0.3
 - Placing a cabinet: when the crosshair was on nothing within reach, the see-through cabinet disappeared and the cabinet was saved at 0, 0 in the sea. It now stands on the floor in front of you until you aim at a spot, the reach is longer, and 0, 0 is refused. A cabinet that was saved there can be moved with the admin page. Thanks to Keith (Crown City RP) for the report.
